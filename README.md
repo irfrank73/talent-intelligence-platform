@@ -1,6 +1,8 @@
 # Talent Intelligence Platform
 
-A resume intelligence application that transforms unstructured PDF and Word documents into structured candidate profiles, enabling users to search, filter, and explore professional experience through an interactive Streamlit interface.
+An interactive candidate search and talent intelligence application built with Python and Streamlit.
+
+**[Launch the Live App](https://talent-intelligence-platform.streamlit.app)**
 
 ## Project Overview
 
